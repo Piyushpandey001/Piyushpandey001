@@ -1,0 +1,395 @@
+@media (larg) {
+    .wrapper{
+        height: 200px;
+    }
+}  
+@media (min-width: 768px) {
+    .nav {
+      max-height: none;
+      top: 0;
+      position: relative;
+      float: right;
+      width: fit-content;
+      background-color: transparent;
+    }
+    .menu li {
+      float: left;
+    }
+    .menu a:hover {
+      background-color: transparent;
+      color: var(--gray);
+    }
+
+    .hamb {
+      display: none;
+    }
+  }
+
+@media (max-width: 850px) {
+    .homImg img {
+        width: 400px;
+        height: auto;
+        overflow: hidden;
+    }
+
+    .home h4 {
+        font-family: sans-serif;
+        font-size: 40px;
+        line-height: 35px;
+        font-weight: 1000;
+        color: rgb(0, 0, 0);
+    }
+
+    section {
+        width: 90%;
+        height: 100%;
+        display: grid;
+        gap: 10px;
+        grid-template-columns: repeat(2, 1fr);
+        justify-content: space-around;
+        margin: 70px auto;
+     }
+     .side h6{
+        font-size: 15px;
+     }
+     .side button{
+       width: 100px;
+     }
+    section .servicsBox {
+        width: 82%;
+        margin-left: 30px;
+     }
+     .servicsBox img {
+        width: 100%;
+        height: 300px;
+        border-radius: 5px;
+        background-size: cover;
+     }
+     h1 {
+        width: 3%;
+        position: absolute;
+        top: 10px;
+        left: 94%;
+        color: black;
+        border: #1eff00;
+        cursor: pointer;
+     }
+     
+     h1:before {
+        content: attr(data-count);
+        position: absolute;
+        color: white;
+        right: 10px;
+        font-size: 15px;
+        text-align: center;
+        top: -10px;
+        width: 20px;
+        height: 20px;
+        background: rgb(255, 0, 0);
+        border-radius: 50%;
+        opacity: 0;
+     }
+     .contact-img{
+        gap: 120px;
+     }
+
+
+}
+
+@media (max-width:700px) {
+    .homImg img {
+        width: 350px;
+        height: auto;
+        overflow: hidden;
+    }
+
+    .home h4 {
+        font-family: sans-serif;
+        font-size: 30px;
+        line-height: 30px;
+        font-weight: 1000;
+        color: rgb(0, 0, 0);
+    }
+    .container {
+        display: none;
+    }
+}
+
+@media (max-width: 650px) {
+   
+    section .servicsBox {
+        margin-left: 20px;
+     }
+   
+     h1:before {
+       
+        font-size: 11px;
+        width: 14px;
+        height: 14px;
+        background: rgb(255, 0, 0);
+     }
+     h1 {
+        width: 3%;
+        font-size: 1rem;
+        position: absolute;
+        top: 26px;
+        left: 80%;
+        color: black;
+        border: #1eff00;
+        cursor: pointer;
+     }
+     .wrapper{
+        height: 50px;
+     }
+     .logo{
+        width: 40x;
+        font-size: 40px;
+     }
+}
+@media (max-width: 690px) {
+   
+
+    #item img {
+        display: none;
+    }
+}
+
+@media (max-width:700px) {
+    .homImg img {
+        width: 280px;
+        height: auto;
+        overflow: hidden;
+    }
+
+    .home h4 {
+        font-family: sans-serif;
+        font-size: 22px;
+        line-height: 25px;
+        font-weight: 1000;
+        color: rgb(0, 0, 0);
+    }
+
+    .home p {
+        font-family: sans-serif;
+        font-size: 12px;
+        line-height: 15px;
+        font-weight: 600;
+        color: rgb(0, 0, 0);
+    }
+    .container {
+        display: none;
+    }
+}
+
+@media (max-width:440px) {
+    .homImg img {
+        width: 220px;
+        height: auto;
+        overflow: hidden;
+    }
+
+    .home h4 {
+        font-family: sans-serif;
+        font-size: 16px;
+        line-height: 20px;
+        font-weight: 1000;
+        color: rgb(0, 0, 0);
+    }
+
+    .home .text p {
+        font-family: sans-serif;
+        font-size: 8px;
+        line-height: 10px;
+        font-weight: 600;
+        color: rgb(0, 0, 0);
+    }
+
+
+
+    #item .button {
+        line-height: 5px;
+        font-size: 10px;
+    }
+
+ 
+
+    .btn {
+        height: 22px;
+        line-height: 2px;
+        width: 70px;
+        font-size: 10px;
+    }
+
+    .container {
+        display: none;
+    }
+
+    .menu ul li i {
+        display: none;
+    }
+
+
+    .menu ul li a {
+        font-size: 15px;
+        margin: 0;
+        gap: 10px;
+        width: 100px;
+    }
+}
+
+@media (max-width: 275px) {
+
+
+    .servicsBox img {
+        width: 100%;
+        height: 100px;
+        border-radius: 5px;
+        background-size: cover;
+     }
+
+    .item .btn {
+        width: 80px;
+        height: 23px;
+        font-size: 10px;
+
+    }
+
+    .item .btn {
+        margin-left: 10px;
+    }
+
+ 
+
+    .home .text h4 {
+        font-size: 7px;
+        line-height: 8px;
+    }
+
+    .home .text p {
+        font-size: 7px;
+        line-height: 8px;
+    }
+
+    .homImg img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .home .text .Buy {
+        font-size: 9px;
+        height: 15px;
+        width: 55px;
+        line-height: 15px;
+    }
+
+    #item ul {
+        flex-direction: column;
+
+    }
+
+    #item {
+        height: 100%;
+
+    }
+
+    #item .button a {
+        font-size: 8px;
+        line-height: 1px;
+    }
+
+    #item .button {
+        width: 100%;
+        margin: 1px;
+        height: 1px;
+
+    }
+    /* section .servicsBox {
+        margin-left: 20px;
+        height: 200px;
+    } */
+    .side p{
+        font-size: 10px;
+        padding: 1px;
+    }
+    .side h6{
+       padding: 0%;
+    }
+
+
+
+    .btn {
+        height: 30px;
+        line-height: 2px;
+        width: 111px;
+        font-size: 18px;
+    }
+
+ 
+}
+
+@media (max-width: 350px) {
+    nav .logo {
+        width: 25px;
+        height: 25px;
+    }
+
+    nav {
+        margin-top: -10px;
+        height: 40px;
+    }
+
+    .menu ul li a {
+        font-size: 10px;
+        text-decoration: none;
+        color: black;
+    }
+    .menu ul{
+        display: none;
+    }
+    .cdn{
+        display: inline;
+    }
+
+  
+}
+@media (max-width:220px) {
+    .wrapper {
+        background-color: #b1e2ff;
+        box-shadow: 1px 1px 5px 0px rgb(85 83 83);
+        position: sticky;
+        top: 0;
+        border-radius: 5px;
+        margin-left: 5px;
+        height: 53px;
+        width: 100%;
+        z-index: 50;
+    }
+    .logo{
+        display: inline-block;
+        color: #fff;
+       width: 30px;
+       margin-top: 8px;
+        margin-left: 10px;
+      }
+    .menu a {
+        text-decoration: none;
+        display: block;
+        padding: 1px;
+        line-height: 10px;
+        font-size: 6px;
+        /* font-weight: 600; */
+        color: rgb(14, 13, 13);
+    }
+    .menu li {
+      height: 15px;
+    }
+    .hamb {
+        cursor: pointer;
+        float: right;
+        padding: 25px 15px;
+    }
+    .nav{
+        height: 300px;
+    }
+
+}

@@ -1,0 +1,126 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+  }
+  
+  /* Header Styles */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ff7f00;
+    padding: 10px 20px;
+  }
+  
+  header .logo img {
+    width: 120px;
+  }
+  
+  header .search-bar input {
+    width: 400px;
+    padding: 10px;
+    border-radius: 30px;
+    border: none;
+    font-size: 16px;
+  }
+  
+  header .profile img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+  }
+  
+  /* Categories Section */
+  .categories {
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .categories h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+  
+  .category-list {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+  }
+  
+  .category-card {
+    background-color: #ffcc99;
+    padding: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .category-card:hover {
+    background-color: #ff9966;
+  }
+  
+  /* Restaurant Section */
+  .restaurants {
+    padding: 20px;
+  }
+  
+  .restaurants h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  
+  .restaurant-list {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  
+  .restaurant-card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 200px;
+    text-align: center;
+    padding: 15px;
+    transition: transform 0.3s ease;
+  }
+  
+  .restaurant-card:hover {
+    transform: scale(1.05);
+  }
+  
+  .restaurant-card img {
+    width: 100%;
+    border-radius: 10px;
+  }
+  
+  .restaurant-card h3 {
+    margin-top: 10px;
+    font-size: 20px;
+  }
+  
+  .restaurant-card p {
+    font-size: 14px;
+    color: #777;
+  }
+  
+  /* Footer */
+  footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 30px;
+  }
+  
